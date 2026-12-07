@@ -1,4 +1,3 @@
-:root {}
 
 /* font */
 body {
@@ -7,10 +6,23 @@ body {
   font-style: normal;
   letter-spacing: 1px;
   font-size: 1.1rem;
+  max-width: 600px;
 }
 
 /* Nav */
 
 /* Product layout (grid) */
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1 1fr;
+}
+
+/* Crimson is a placeholder color just so we can see what it's going to look like in the end. */
+.menu-card {
+  background-color: crimson;
+  border-radius: 5%;
+  max-width: 90vw;
+  margin: 8px;
+}
 
 /* PC Layout  */
