@@ -1,3 +1,16 @@
+:root {
+  ---primary-color: #000000;
+  ---secondary-color: #6666;
+  ---primary-accent: #0FF0FC;
+  ---secondary-accent: #9D00FF;
+  ---text: #FFFFFF;
+}
+
+.light {
+  ---primary-color: #FFFFFF;
+  ---secondary-color: #777777;
+  ---text: #000;
+}
 
 /* font */
 body {
@@ -7,9 +20,15 @@ body {
   letter-spacing: 1px;
   font-size: 1.1rem;
   max-width: 600px;
+  background-color: var(---primary-color);
+  color: var(---text);
 }
 
 /* Nav */
+
+nav {
+  background-color: (---secondary-color);
+}
 
 /* Product layout (grid) */
 .menu-grid {
@@ -17,12 +36,18 @@ body {
   grid-template-columns: 1 1fr;
 }
 
-/* Crimson is a placeholder color just so we can see what it's going to look like in the end. */
+
 .menu-card {
-  background-color: crimson;
+  background-color: var(---secondary-color);
   border-radius: 5%;
   max-width: 90vw;
   margin: 8px;
+  border: 5px solid var(---primary-accent);
+  padding: 10px;
+}
+
+.menu-images {
+  transform: scale(0.3);
 }
 
 /* PC Layout  */
