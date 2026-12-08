@@ -1,5 +1,13 @@
 /* Featured Image Landing */
 
+.page-header {
+    background-color: var(---secondary-color);
+    min-width: 90vw;
+    padding: 1%;
+    border: 2px double var(---secondary-accent);
+    margin: 5px 0;
+}
+
 /* Test Code  */
 
 /* PC Layout */
