@@ -44,7 +44,7 @@ nav {
 /* Product layout (grid) */
 .menu-grid {
   display: grid;
-  grid-template-columns: 1 1fr;
+  grid-template-columns: 1fr;
 }
 
 
@@ -73,7 +73,7 @@ nav {
 @media (min-width: 1024px) {
   /* add PC specific changes to this later */
   .menu-grid {
-    grid-template-columns: 4 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
   }
   .menu-card {
     max-width: 25vw;
