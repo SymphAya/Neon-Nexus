@@ -14,20 +14,31 @@
 
 /* font */
 body {
-  font-family: "VT323", monospace;
+  font-family: "Turret Road", sans-serif;
   font-weight: 400;
   font-style: normal;
   letter-spacing: 1px;
   font-size: 1.1rem;
-  max-width: 600px;
+  min-width: 100%;
+  max-width: 1023px;
   background-color: var(---primary-color);
   color: var(---text);
+  margin: 0;
 }
 
 /* Nav */
 
 nav {
-  background-color: (---secondary-color);
+  background-color: var(---secondary-color);
+  max-width: 100%;
+  /* display: flex;
+  flex-direction: row; */
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(---primary-accent);
+  margin: 8px;
 }
 
 /* Product layout (grid) */
@@ -44,10 +55,35 @@ nav {
   margin: 8px;
   border: 5px solid var(---primary-accent);
   padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .menu-images {
-  transform: scale(0.3);
+  max-width: 70%;
+  display: flex;
+  background-color: var(---primary-accent);
+  border-radius: 5%;
+  border: 5px solid var(---secondary-accent);
 }
 
 /* PC Layout  */
+
+@media (min-width: 1024px) {
+  /* add PC specific changes to this later */
+  .menu-grid {
+    grid-template-columns: 4 1fr;
+  }
+  .menu-card {
+    max-width: 25vw;
+  }
+  .nav-links {
+    font-size: 1.5rem;
+    /* margin: 8px; */
+  }
+
+  nav {
+    min-height: 30px;
+  }
+}
