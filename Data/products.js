@@ -1,14 +1,18 @@
 console.log("Hewwo World");
-let totalItems = 0;
+
+// variables and additions to doc 
+const totalItems = document.getElementById("total");
 let totalPrice = 0;
 
+// item counter
 function addItem() {
-    totalItems += 1;
+    totalItems.textContent = Number(totalItems.textContent) + 1;
+
+    console.log(totalItems);
     // const itemPrice = document.querySelector(".price");
     // console.log(itemPrice);
     // totalPrice += itemPrices[i];
     // console.log(itemPrice.textContent);
-    console.log(totalItems);
     // console.log(totalPrice);
 }
 const word = "Hello";
@@ -25,6 +29,7 @@ const menuCard = document.querySelectorAll(".menu-card");
 let itemPrices = [];
 let totalPriclkjdsalkjsad = 0;
 
+// adding items to cart 
 function addButton() {
     for(let i = 0; i < menuCard.length; i++) {
         const cartButton = document.createElement("button");
