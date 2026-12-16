@@ -4,7 +4,7 @@ let totalPrice = 0;
 
 function addItem() {
     totalItems += 1;
-    const itemPrice = document.querySelector(".price");
+    // const itemPrice = document.querySelector(".price");
     // console.log(itemPrice);
     totalPrice += Number(itemPrice.textContent.slice(1));
     // console.log(itemPrice.textContent);
@@ -27,10 +27,13 @@ function addButton() {
     for(let i = 0; i < menuCard.length; i++) {
         const cartButton = document.createElement("button");
         console.log(menuCard);
+        const itemPrice = menuCard[i].querySelector(".price");
+        console.log(itemPrice);
         cartButton.textContent = "Add to Cart";
         cartButton.classList.add("cart-button");
         cartButton.addEventListener("click", addItem);
         menuCard[i].append(cartButton);
+        // return itemPrice.textContent;
     }
 }
 
