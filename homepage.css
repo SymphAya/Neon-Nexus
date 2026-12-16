@@ -6,7 +6,13 @@
     padding: 1%;
     border: 2px double var(---secondary-accent);
     margin: 5px 0;
-}
+    background-image: url(../../Assets/Photo-Images/HomepagePhoto.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}  
+
 
 /* Test Code  */
 
