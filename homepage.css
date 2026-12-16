@@ -17,3 +17,9 @@
 /* Test Code  */
 
 /* PC Layout */
+@media (min-width: 1024px) {
+    .page-header {
+        height: 20rem;
+        /* width: 90.8rem; */
+    }
+}
