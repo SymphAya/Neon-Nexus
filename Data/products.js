@@ -6,10 +6,10 @@ function addItem() {
     totalItems += 1;
     // const itemPrice = document.querySelector(".price");
     // console.log(itemPrice);
-    totalPrice += Number(itemPrice.textContent.slice(1));
+    // totalPrice += itemPrices[i];
     // console.log(itemPrice.textContent);
     console.log(totalItems);
-    console.log(totalPrice);
+    // console.log(totalPrice);
 }
 const word = "Hello";
 console.log(word);
@@ -22,19 +22,33 @@ console.log(word.slice(0,-3));
 // ]
 
 const menuCard = document.querySelectorAll(".menu-card");
+let itemPrices = [];
+let totalPriclkjdsalkjsad = 0;
 
 function addButton() {
     for(let i = 0; i < menuCard.length; i++) {
         const cartButton = document.createElement("button");
-        console.log(menuCard);
+        // console.log(menuCard);
         const itemPrice = menuCard[i].querySelector(".price");
-        console.log(itemPrice);
+        // console.log(itemPrice);
+        itemPrice.textContent.slice(1);
+        console.log(itemPrice.textContent.slice(1));
+        itemPrices.push(Number(itemPrice.textContent.slice(1)));
         cartButton.textContent = "Add to Cart";
         cartButton.classList.add("cart-button");
         cartButton.addEventListener("click", addItem);
         menuCard[i].append(cartButton);
-        // return itemPrice.textContent;
     }
+    console.log(itemPrices);
 }
 
 addButton();
+
+function makeTotal() {
+    for(let i = 0; i < itemPrices.length; i++) {
+        totalPriclkjdsalkjsad += itemPrices[i];
+    }
+    console.log(totalPriclkjdsalkjsad);
+}
+
+makeTotal();
