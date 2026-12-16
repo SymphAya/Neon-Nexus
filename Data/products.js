@@ -9,6 +9,10 @@ function addItem() {
     totalItems.textContent = Number(totalItems.textContent) + 1;
 
     console.log(totalItems);
+    if (Number(totalItems.textContent) > 3) {
+        console.error(`Too many items.`);
+        totalItems.textContent = Number(totalItems.textContent) - 4;
+    }
     // const itemPrice = document.querySelector(".price");
     // console.log(itemPrice);
     // totalPrice += itemPrices[i];
