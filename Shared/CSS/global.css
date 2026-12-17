@@ -46,6 +46,7 @@ nav {
 
 .nav-image {
   max-width: 30px;
+  filter: invert(100%);
 }
 
 /* Product layout (grid) */
