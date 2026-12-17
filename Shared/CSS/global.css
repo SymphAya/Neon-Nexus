@@ -88,6 +88,10 @@ nav {
   margin: 8px;
 }
 
+.cart-button:hover, .cart-button:focus-visible {
+  
+}
+
 /* PC Layout  */
 
 @media (min-width: 1024px) {
