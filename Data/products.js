@@ -12,6 +12,7 @@ function addItem() {
     if (Number(totalItems.textContent) > 3) {
         console.error(`Too many items.`);
         totalItems.textContent = Number(totalItems.textContent) - 4;
+        console.log(localStorage.getItem("menuItem"))
     }
     // const itemPrice = document.querySelector(".price");
     // console.log(itemPrice);
@@ -47,6 +48,8 @@ function addButton() {
         cartButton.classList.add("cart-button");
         cartButton.addEventListener("click", addItem);
         menuCard[i].append(cartButton);
+        localStorage.setItem("menuItem", JSON.stringify(menuCard[i]));
+        const item = localStorage.getItem("menuItem");
     }
     console.log(itemPrices);
 }
