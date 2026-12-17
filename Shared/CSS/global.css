@@ -44,6 +44,10 @@ nav {
   margin: 8px;
 }
 
+.nav-image {
+  max-width: 30px;
+}
+
 /* Product layout (grid) */
 .menu-grid {
   display: grid;
